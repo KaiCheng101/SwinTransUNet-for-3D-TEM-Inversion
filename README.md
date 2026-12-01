@@ -68,7 +68,7 @@ Li, F., and Cheng, J., 2023. 3D finite-difference transient electromagnetic mode
 
 If you use this implementation, please cite the associated manuscript once its final bibliographic details are available:
 
-Deep Learning for Three-Dimensional Transient Electromagnetic Inversion, Geophysics.
+Three-Dimensional Transient Electromagnetic Inversion Using SwinTransUNet, Geophysics.
 
 ## License
 
